@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "name": "Al Madinah Cultural Center",
+    "location": "Coffman 236",
+    "campus": "East Bank",
+    "size": "large",
+    "capacity": 45,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": true,
+      "private": false,
+      "clean": true
+    },
+    "privacy_details": "A curtain is used for separation within the space. However, doors are usually open, so the room may be visible from outside.",
+    "access_guide": "The room is located on the second floor of the AMCC. Enter through the main entrance, take the elevator to the second floor, and proceed to the right end of the building. The space is generally open throughout the day on weekdays, though it may be locked during off-hours, weekends, and holidays."
+  },
+  {
+    "id": 2,
+    "name": "Appleby Quiet & Tech Free Space",
+    "location": "Appleby Hall 165",
+    "campus": "East Bank",
+    "size": "small",
+    "capacity": 3,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": false,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "There is no gender separation or internal divider. However, the room is private from public view except for a glass panel on the door which allows some visibility.",
+    "access_guide": "Enter Appleby from the main entrance, take a left into the MCAE section of the building, and locate room 165."
+  },
+  {
+    "id": 3,
+    "name": "Borlaug Space",
+    "location": "Borlaug Hall 444",
+    "campus": "St. Paul",
+    "size": "small",
+    "capacity": 4,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": false,
+      "divider": false,
+      "private": true,
+      "clean": false
+    },
+    "privacy_details": "An occupied sign is posted outside to indicate when the space is in use.",
+    "access_guide": null
+  },
+  {
+    "id": 4,
+    "name": "Earl E. Bakken Meditation Space",
+    "location": "Mayo Building 200-6",
+    "campus": "East Bank",
+    "size": "small",
+    "capacity": 4,
+    "amenities": {
+      "prayer_rugs": false,
+      "wudu_access": true,
+      "divider": false,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": null,
+    "access_guide": "This space is open when it isn't scheduled for programming and when a staff member is available on-site. This means that the room is often locked away and inaccessible. The Open Meditation schedule should show available times for the week."
+  },
+  {
+    "id": 5,
+    "name": "HSEC Wellbeing Studio",
+    "location": "HSEC 7-162",
+    "campus": "East Bank",
+    "size": "large",
+    "capacity": 20,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": false,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "There is no gender separation or internal divider. The room is mostly private from public view aside from a thin glass panel which allows some visibility from outside.",
+    "access_guide": "Go up to the 7th floor of HSEC and locate the room. The door has a PIN-code lock (see umnpray.org for the code)."
+  },
+  {
+    "id": 6,
+    "name": "HSEC Wellness Rooms",
+    "location": "HSEC 2-109, 2-111",
+    "campus": "East Bank",
+    "size": "small",
+    "capacity": 2,
+    "amenities": {
+      "prayer_rugs": false,
+      "wudu_access": true,
+      "divider": false,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "This room is locked from outside with occupied signage to indicate active use.",
+    "access_guide": "Both rooms have PIN-code locks (see umnpray.org for the code)."
+  },
+  {
+    "id": 7,
+    "name": "Hanson Space",
+    "location": "Hanson Hall Breakout Room 1-122",
+    "campus": "West Bank",
+    "size": "medium",
+    "capacity": 10,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": true,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "There is a large divider in the space and the room is hidden from outside aside from a thin glass panel.",
+    "access_guide": "This room is currently only accessible to active Carlson students and a U-Card is required for entry. Upon entering Hanson from the front, take a left and locate Breakout Room 1-122."
+  },
+  {
+    "id": 8,
+    "name": "Health Sciences Library Meditation Room",
+    "location": "HSEC 5-144",
+    "campus": "East Bank",
+    "size": "small",
+    "capacity": 4,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": false,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "The room does not have a divider. It is locked from outside and can only be accessed with a key.",
+    "access_guide": "To access this space, you must first obtain a key."
+  },
+  {
+    "id": 9,
+    "name": "Humphrey School Reflection Space",
+    "location": "Humphrey School 188",
+    "campus": "West Bank",
+    "size": "small",
+    "capacity": 2,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": true,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "This space is completely private. It is separated into two cubicles for men and women.",
+    "access_guide": null
+  },
+  {
+    "id": 10,
+    "name": "Lind Space",
+    "location": "Lind L109",
+    "campus": "East Bank",
+    "size": "small",
+    "capacity": 3,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": false,
+      "private": true,
+      "clean": false
+    },
+    "privacy_details": "There is no gender separation or internal divider. The room is private from public view.",
+    "access_guide": "Enter the basement level of Lind and locate room L109."
+  },
+  {
+    "id": 11,
+    "name": "Peik Reflection Room",
+    "location": "Peik Hall 27",
+    "campus": "East Bank",
+    "size": "medium",
+    "capacity": 15,
+    "amenities": {
+      "prayer_rugs": false,
+      "wudu_access": false,
+      "divider": false,
+      "private": false,
+      "clean": true
+    },
+    "privacy_details": "There is no gender separation or divider. The room has a classroom-style layout with tables and chairs inside.",
+    "access_guide": null
+  },
+  {
+    "id": 12,
+    "name": "Pillsbury Space",
+    "location": "Pillsbury Hall 125",
+    "campus": "East Bank",
+    "size": "medium",
+    "capacity": 10,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": false,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "The space does not have a door, but a large whiteboard is positioned to provide visual privacy.",
+    "access_guide": "Enter Pillsbury Hall and locate the open room next to the stairs on the first floor."
+  },
+  {
+    "id": 13,
+    "name": "Walter Reflection Room",
+    "location": "Walter 212A",
+    "campus": "East Bank",
+    "size": "small",
+    "capacity": 3,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": false,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "The room is locked from the outside, and so it is inherently gender separated as access is controlled. The room is private from public view.",
+    "access_guide": "The door to this room is locked at all times. To obtain access, you must check out the key at the Walter 2nd floor service desk with a valid U-Card or student ID number. You may also reserve the room ahead of time at https://umn.libcal.com/space/161972"
+  },
+  {
+    "id": 14,
+    "name": "Weaver-Densford Space",
+    "location": "Weaver-Densford 4-130",
+    "campus": "East Bank",
+    "size": "small",
+    "capacity": 1,
+    "amenities": {
+      "prayer_rugs": false,
+      "wudu_access": false,
+      "divider": false,
+      "private": true,
+      "clean": false
+    },
+    "privacy_details": "This space is not entirely enclosed. There are two curtains you can draw (one in the front and one in the back) for some amount of privacy.",
+    "access_guide": "The room is difficult to locate and is not IN Room 4-130. Once you take the elevator to the 4th floor and locate room 4-130, take the narrow hallway that is on the right side of the room. Take another right at the end of that hallway where you will see two curtains are able to be drawn out to form a makeshift room."
+  },
+  {
+    "id": 15,
+    "name": "Wilson Reflection Room",
+    "location": "Wilson 470",
+    "campus": "West Bank",
+    "size": "medium",
+    "capacity": 6,
+    "amenities": {
+      "prayer_rugs": true,
+      "wudu_access": true,
+      "divider": true,
+      "private": true,
+      "clean": true
+    },
+    "privacy_details": "The space has a gender divider and is private from public view.",
+    "access_guide": "Enter Wilson library and take the elevator to the 4th floor. From there, take a left and locate the room."
+  }
+]
