@@ -33,7 +33,8 @@ python sim/simulate.py
 
 ### todo
 
-- [ ] next: write tests in tests/
+- [x] write tests in tests/
+- [ ] next: build the simulation in sim/simulate.py
 - [ ] Gather all the rooms and their location and capacity from umnpray.org
 - [ ] more test cases
 - [ ] multi-room requests
