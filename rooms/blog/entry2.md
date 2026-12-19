@@ -1,4 +1,3 @@
-The algorithm
 
 Next I had to work out how to choose which bookings to accept for each room. My first thought was to just take the biggest booking first. But that doesn’t always work, as one big booking could block lots of smaller ones that add up to more.
 
